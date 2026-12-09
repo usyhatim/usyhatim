@@ -4,7 +4,7 @@
 
 ### About Me
 
-Currently a 21-year-old learning to code & secure my world 
+Currently a 21-year-old learning to code & secure my world .
 
 ---
 
@@ -17,7 +17,7 @@ Currently a 21-year-old learning to code & secure my world
 
 ---
 
-### 🧰 Current Tech Stack
+### Current Tech Stack
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
