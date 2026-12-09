@@ -1,6 +1,6 @@
 <h1 align="left">ashley's corner of headspace ✨</h1>
 
-<img align="right" alt="side-image" width="400" src="/header2.png">
+<img align="right" alt="side-image" width="400" src="/header1234.jpg">
 
 ### About Me
 
