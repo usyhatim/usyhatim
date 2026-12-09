@@ -1,10 +1,10 @@
 <h1 align="left">ashley's corner of headspace ✨</h1>
 
-<img align="right" alt="side-image" width="400" src="/header1234.jpg">
+<img align="right" alt="side-image" width="400" src="/header1.png">
 
 ### About Me
 
-Currently a 20-year-old learning to code while getting lost in indie games ✨  
+Currently a 21-year-old learning to code while getting lost in indie games ✨  
 I love Python and JavaScript, but I'm always exploring new territories.
 
 ---
