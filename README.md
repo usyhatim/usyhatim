@@ -1,20 +1,19 @@
-<h1 align="left">ashley's corner of headspace ✨</h1>
+<h1 align="left"> yusra's corner of headspace ✨</h1>
 
 <img align="right" alt="side-image" width="400" src="/header1.png">
 
 ### About Me
 
-Currently a 21-year-old learning to code while getting lost in indie games ✨  
-I love Python and JavaScript, but I'm always exploring new territories.
+Currently a 21-year-old learning to code & secure my world 
 
 ---
 
-### Current Goals
+### Currently
 
-1. Building and documenting **full-stack web projects** using modern JavaScript frameworks.
-2. Exploring more areas of **cybersecurity**, focusing on foundational concepts, tools, and hands-on practice.
+1. Building and documenting **full-stack web projects** using modern JavaScript frameworks. 
+2. Exploring **red teaming**, focusing on foundational concepts, tools, and hands-on practice.
 3. Improving **Git workflow**, including branching, pull requests, and version control best practices.
-4. Applying key **web security principles** in full-stack projects, such as user authentication (JWT, OAuth), access control, preventing common attacks (XSS, CSRF, SQLi), and using secure coding practices.
+4. Applying key **web security principles** in full-stack projects, such as user authentication (JWT, OAuth), access control, preventing common attacks (XSS, CSRF, SQLi), and using secure coding practices. 
 
 ---
 
